@@ -1,0 +1,189 @@
+
+.gerenciar-avisos {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 30px;
+  color: #164b38;
+}
+
+.ga-card {
+  background: #ffffff;
+  border: 1px solid #dce5d9;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.ga-card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #164b38;
+}
+
+.ga-subtitulo {
+  color: #74857b;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.ga-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ga-form label {
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.ga-form input,
+.ga-form textarea,
+.ga-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border: 1px solid #d6dfd6;
+  border-radius: 9px;
+  background: #f5f7f2;
+  font-family: inherit;
+  font-size: 15px;
+  color: #164b38;
+  outline: none;
+}
+
+.ga-form input:focus,
+.ga-form textarea:focus,
+.ga-form select:focus {
+  border-color: #176b4b;
+}
+
+.ga-form textarea {
+  resize: vertical;
+}
+
+.ga-acoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.gerenciar-avisos button {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.gerenciar-avisos button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.gerenciar-avisos .ga-publicar {
+  background: #176b4b;
+  color: white;
+  margin-top: 12px;
+}
+
+.gerenciar-avisos .ga-publicar:hover {
+  background: #10583c;
+}
+
+.gerenciar-avisos .ga-cancelar {
+  background: #e8ece6;
+  color: #164b38;
+  margin-top: 12px;
+}
+
+.ga-aviso {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  margin-top: 18px;
+  background: #f5f7f2;
+  border-left: 5px solid #176b4b;
+  border-radius: 10px;
+}
+
+.ga-aviso.ga-laranja {
+  border-left-color: #fa9230;
+}
+
+.ga-informacoes {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.ga-informacoes small {
+  color: #74857b;
+}
+
+.ga-informacoes h3 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.ga-informacoes p {
+  color: #74857b;
+  line-height: 1.5;
+}
+
+.gerenciar-avisos .ga-editar {
+  background: #e0ebe2;
+  color: #176b4b;
+}
+
+.gerenciar-avisos .ga-excluir {
+  background: #fbe8e8;
+  color: #b33b3b;
+}
+
+.ga-mensagem {
+  margin-top: 18px;
+  color: #164b38;
+}
+
+.admin-abas {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.admin-abas button {
+  padding: 13px 24px;
+  border: 1px solid #d6dfd6;
+  border-radius: 9px;
+  background: white;
+  color: #164b38;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.admin-abas button.ativa {
+  background: #176b4b;
+  color: white;
+  border-color: #176b4b;
+}
+
+@media (max-width: 600px) {
+  .ga-card {
+    padding: 18px;
+  }
+
+  .ga-aviso {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-abas button {
+    flex: 1;
+    padding: 12px;
+  }
+}

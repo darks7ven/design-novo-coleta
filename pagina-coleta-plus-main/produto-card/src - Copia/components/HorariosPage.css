@@ -1,0 +1,245 @@
+.horarios-page {
+  --horarios-verde-escuro: #244c3b;
+  --horarios-verde-salvia: #789477;
+  --horarios-verde-claro: #d7dfce;
+  --horarios-grafite: #303b35;
+  --horarios-sombra: rgb(36 76 59 / 12%);
+  min-height: calc(100vh - 60px);
+  padding: 28px 20px 80px;
+  background: linear-gradient(135deg, #eef3eb, #f6f4ee 50%, #edf3ea);
+  color: var(--horarios-grafite);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.horarios-page h1,
+.horarios-page h2,
+.horarios-page h3 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+}
+
+.horarios-hero,
+.horarios-busca,
+.horarios-coleta,
+.horarios-info {
+  width: min(100%, 1160px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.horarios-hero {
+  padding: 34px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, rgb(36 76 59 / 94%), rgb(120 148 119 / 80%));
+  box-shadow: 0 25px 50px rgb(36 76 59 / 18%);
+  color: #ffffff;
+}
+
+.horarios-kicker {
+  margin: 0 0 16px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.horarios-hero h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+}
+
+.horarios-hero > p:last-child {
+  max-width: 700px;
+  margin: 0;
+  color: rgb(255 255 255 / 84%);
+  line-height: 1.7;
+}
+
+.horarios-busca {
+  margin-top: 32px;
+}
+
+.horarios-busca label {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--horarios-verde-escuro);
+  font-weight: 700;
+}
+
+.horarios-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border: 1px solid rgb(36 76 59 / 10%);
+  border-radius: 18px;
+  background: rgb(255 255 255 / 80%);
+  box-shadow: 0 8px 24px rgb(36 76 59 / 6%);
+}
+
+.horarios-input input {
+  width: 100%;
+  padding: 18px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--horarios-grafite);
+  font: inherit;
+}
+
+.horarios-sem-resultados {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgb(120 148 119 / 8%);
+  color: var(--horarios-verde-escuro);
+}
+
+.horarios-coleta {
+  margin-top: 32px;
+}
+
+.horarios-titulo {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.horarios-titulo p {
+  margin: 0 0 12px;
+  color: var(--horarios-verde-salvia);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.horarios-titulo h2 {
+  margin: 0;
+  color: var(--horarios-verde-escuro);
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.horarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 20px;
+}
+
+.horario-card,
+.horarios-info-card {
+  padding: 20px 18px;
+  border: 1px solid rgb(36 76 59 / 8%);
+  border-radius: 24px;
+  background: rgb(255 255 255 / 75%);
+  box-shadow: 0 18px 40px var(--horarios-sombra);
+}
+
+.horario-card-titulo,
+.horarios-info-titulo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.horario-card-titulo > span,
+.horarios-info-titulo > span {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--horarios-verde-salvia), var(--horarios-verde-claro));
+  font-size: 1.3rem;
+}
+
+.horario-card h3 {
+  margin: 0;
+  color: var(--horarios-verde-escuro);
+  font-size: 1.5rem;
+}
+
+.horario-card ul,
+.horarios-info-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.horario-card li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgb(120 148 119 / 14%);
+  border-radius: 14px;
+  background: rgb(120 148 119 / 12%);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.horario-card time {
+  min-width: 62px;
+  padding: 5px 8px;
+  border: 1px dashed rgb(36 76 59 / 20%);
+  border-radius: 8px;
+  color: var(--horarios-verde-escuro);
+  text-align: center;
+}
+
+.horarios-nota {
+  margin: 16px 0 0;
+  color: #64736a;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.horarios-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.horarios-info-card {
+  padding: 22px 20px;
+  box-shadow: 0 18px 40px rgb(36 76 59 / 8%);
+}
+
+.horarios-info-titulo {
+  margin-bottom: 16px;
+}
+
+.horarios-info-titulo h2 {
+  margin: 0;
+  color: var(--horarios-verde-escuro);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.horarios-info-card p,
+.horarios-info-card li {
+  color: var(--horarios-grafite);
+  line-height: 1.7;
+}
+
+.horarios-info-card ul {
+  margin-top: 18px;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+@media (max-width: 640px) {
+  .horarios-page {
+    padding: 18px 16px 56px;
+  }
+
+  .horarios-hero {
+    padding: 28px 22px;
+    border-radius: 22px;
+  }
+}

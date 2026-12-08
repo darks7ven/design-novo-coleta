@@ -1,0 +1,166 @@
+
+.admin-page {
+  min-height: 100vh;
+  padding: 48px 5%;
+  background: #f4f5ed;
+  color: #173d30;
+}
+
+.admin-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.admin-header p {
+  color: #71867a;
+  margin-bottom: 35px;
+}
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.admin-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e2e8df;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.admin-card span {
+  color: #71867a;
+  font-size: 14px;
+}
+
+.admin-card h2 {
+  font-size: 34px;
+  margin-top: 15px;
+  color: #176b45;
+}
+
+.admin-tabela {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #e2e8df;
+}
+
+.admin-tabela-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.admin-tabela-topo h2 {
+  font-size: 21px;
+}
+
+.admin-tabela-topo select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d6e2d8;
+  background: #f7f9f5;
+  color: #173d30;
+}
+
+.admin-vazio {
+  padding: 50px 20px;
+  text-align: center;
+  color: #71867a;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .admin-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-page {
+    padding: 28px 5%;
+  }
+
+  .admin-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-tabela-topo {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.admin-login {
+  max-width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-login input {
+  padding: 14px;
+  border: 1px solid #d6dfd6;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.admin-login button,
+.admin-header button {
+  background: #176b45;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admin-lista {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.admin-lista th,
+.admin-lista td {
+  padding: 15px;
+  border-bottom: 1px solid #e4e9e4;
+  vertical-align: top;
+}
+
+.admin-lista th {
+  color: #164b38;
+  background: #f5f7f2;
+}
+
+.admin-lista select {
+  padding: 10px;
+  border: 1px solid #d6dfd6;
+  border-radius: 8px;
+  background: #f7f9f5;
+}
+.admin-header button {
+  margin-bottom: 20px;
+  transition: background 0.2s ease;
+}
+
+.admin-header button:hover {
+  background: #125638;
+}
+
+.admin-abas button {
+  transition: background 0.2s ease;
+}
+
+.admin-abas button:not(.ativa):hover {
+  background: #e8efe5;
+}

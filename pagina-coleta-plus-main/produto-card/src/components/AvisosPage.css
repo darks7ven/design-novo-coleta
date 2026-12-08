@@ -1,0 +1,239 @@
+
+.avisos-page {
+  min-height: calc(100vh - 60px);
+  background: transparent;
+  color: #202c28;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.avisos-page main {
+  padding: 28px 3.2%;
+}
+
+/* BANNER PRINCIPAL */
+
+.avisos-page .banner {
+  display: flex;
+  width: 100%;
+  min-height: 210px;
+  align-items: center;
+  padding: 30px 5%;
+  overflow: hidden;
+  border-radius: 22px;
+  background:
+    linear-gradient(
+      90deg,
+      #07452e 0%,
+      #08652eea 48%,
+      #259b3180 100%
+    ),
+    url('/banner-coleta.png') right 65%/cover no-repeat;
+  box-shadow: inset 0 0 0 1px rgb(37 53 46 / 10%);
+}
+
+.avisos-page .banner-texto {
+  display: flex;
+  width: auto;
+  max-width: 100%;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 0 0 24px;
+  border: 0;
+  border-left: 5px solid #45c65a;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: white;
+}
+
+.avisos-page .banner-texto h1 {
+  margin-bottom: 8px;
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 800;
+}
+
+.avisos-page .banner-texto p {
+  color: #f1fff5;
+  font-size: clamp(15px, 1.5vw, 22px);
+}
+
+.banner-link {
+  align-self: flex-start;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 12px;
+  background: #f1faf4;
+  color: #123126;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+/* LISTA DE AVISOS */
+
+.avisos-page .lista-avisos {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  margin: 18px 6px;
+  scroll-margin-top: 20px;
+}
+
+.lista-avisos > .banner-link {
+  background: #08752d;
+  color: white;
+}
+
+.avisos-page .aviso {
+  position: relative;
+  display: flex;
+  min-height: 106px;
+  align-items: center;
+  padding: 17px 18px;
+  border-radius: 0 0 12px 12px;
+  background: rgb(255 255 255 / 92%);
+}
+
+.avisos-page .aviso::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  border-radius: 4px;
+  background: #809982;
+  content: "";
+}
+
+.avisos-page .barra-lateral {
+  width: 6px;
+  height: 61px;
+  flex-shrink: 0;
+  margin-right: 15px;
+  border-radius: 5px;
+  background: #176b4b;
+}
+
+.avisos-page .aviso-laranja .barra-lateral {
+  background: #fa9230;
+}
+
+.avisos-page .aviso-conteudo {
+  flex: 1;
+}
+
+.avisos-page .aviso-data {
+  color: #74817b;
+  font-size: 9px;
+  font-weight: 500;
+}
+
+.avisos-page .aviso h2 {
+  margin: 8px 0 9px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.avisos-page .aviso p {
+  color: #78857e;
+  font-size: 10px;
+}
+
+.avisos-page .ler-comunicado {
+  margin-right: 6%;
+  border: 0;
+  background: transparent;
+  color: #176a4a;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.avisos-page .ler-comunicado:hover {
+  text-decoration: underline;
+}
+
+/* MODAL DE COMUNICADOS */
+
+.avisos-page .modal-fundo {
+  position: fixed;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgb(0 0 0 / 45%);
+  inset: 0;
+}
+
+.avisos-page .modal {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.avisos-page .modal h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.avisos-page .modal p {
+  color: #66736d;
+  line-height: 1.6;
+}
+
+.avisos-page .fechar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: 0;
+  background: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+  .avisos-page main {
+    padding: 15px;
+  }
+
+  .avisos-page .banner {
+    min-height: 160px;
+  }
+
+  .avisos-page .banner-texto {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .avisos-page .banner-texto h1 {
+    font-size: 20px;
+  }
+
+  .avisos-page .lista-avisos {
+    margin: 18px 0;
+  }
+
+  .avisos-page .aviso {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .avisos-page .aviso-conteudo {
+    flex-basis: 80%;
+  }
+
+  .avisos-page .ler-comunicado {
+    margin-top: 5px;
+    margin-left: 21px;
+  }
+}
